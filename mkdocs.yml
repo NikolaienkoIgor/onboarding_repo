@@ -81,6 +81,7 @@ nav:
     - Video Creation Process: gtm/video-creation-process.md
   - Products:
     - eFTI: products/eFTI.md
+    - Peppol Logistics: products/peppol-logistics.md
   - GCP:
     - Installation & Authentication: gcp/installation-authentication.md
     - Docker Image: gcp/docker-image.md
